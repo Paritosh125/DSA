@@ -1,5 +1,10 @@
 class Solution {
     public boolean isPowerOfThree(int n) {
+
+        if(n <= 0)
+        return false ; 
+
+        
         int low = 0;
         int high = n/3 ; 
 
