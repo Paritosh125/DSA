@@ -8,7 +8,7 @@ class Solution {
                 if(stones.charAt(i) == jewels.charAt(j))
                 {
                     count++;
-                    break;
+                   
                 }
             }
         }
