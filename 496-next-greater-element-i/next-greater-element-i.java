@@ -3,7 +3,7 @@ class Solution {
        Stack<Integer> stack = new Stack<>();
        int n = nums2.length;
        HashMap<Integer,Integer> map = new HashMap<>();
-        map.put(n-1,-1);
+        map.put(nums2[n-1],-1);
        stack.push(nums2[n-1]);
        for(int i = n-2 ; i>=0 ; i--)
        {
