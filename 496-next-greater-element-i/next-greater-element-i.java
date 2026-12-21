@@ -29,10 +29,10 @@ class Solution {
         {
             ans[i] = map.get(nums1[i]);
         }
-        else
-        {
-            ans[i] = -1;
-        }
+        // else
+        // {
+        //     ans[i] = -1;
+        // }
        }
        return ans ;
     }
